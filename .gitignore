@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+
+backend/data/uploads/*
+backend/data/processed/*
+
+.pytest_cache/
+.vscode/
+.idea/
+nexus_status.txt
